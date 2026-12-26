@@ -1,0 +1,26 @@
+[
+    {
+        "id": 1,
+        "title": "Complete Python project",
+        "due_date": "2026-12-28",
+        "done": true
+    },
+    {
+        "id": 3,
+        "title": "Practice Python programming",
+        "due_date": null,
+        "done": true
+    },
+    {
+        "id": 4,
+        "title": "submit college assignmentc",
+        "due_date": "2026-12-29",
+        "done": false
+    },
+    {
+        "id": 5,
+        "title": "complete Python assignment",
+        "due_date": "2026-12-28",
+        "done": false
+    }
+]
